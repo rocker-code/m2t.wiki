@@ -56,5 +56,6 @@ Funciona com qualquer projeto Magento 2.4.8+ com esse layout.
 ## Páginas adicionais
 
 - [Ferramentas PHP e hooks](https://github.com/rocker-code/m2t/wiki/Ferramentas-PHP-e-hooks)
+- [SQL no sandbox existente](https://github.com/rocker-code/m2t/wiki/SQL-no-sandbox)
 - [Benchmark](https://github.com/rocker-code/m2t/wiki/Benchmark)
 - [GraphQL](https://github.com/rocker-code/m2t/wiki/GraphQL)

@@ -8,7 +8,7 @@
 | 64 | argumentos inválidos (inclusive caminho que não existe) | conferir se os caminhos são relativos a `src/` |
 | 65 | não é uma worktree Magento | entrar na worktree ou usar `--worktree` |
 | 69 | serviço não ficou saudável (ou Docker caiu durante readiness) | ler estado, healthcheck, logs redigidos, causa e ações tentadas; a recuperação conhecida do cookie AMQP já foi tentada uma vez |
-| 70 | falha no build do vendor (inclusive falta de credenciais) | configurar credenciais ou ler a saída do Composer |
+| 70 | falha no build do vendor (inclusive falta de credenciais) | configurar credenciais ou inspecionar o log privado indicado, se disponível |
 | 73 | instância ocupada (`--no-wait`) | esperar ou rodar sem `--no-wait` |
 | 76 | o lock exige PHP ou extensão que o runner não tem | atualizar `runner/Dockerfile` |
 | 78 | erro de configuração: Docker ou Compose ausente, daemon inacessível, imagem não baixa, variável inválida | ver a mensagem |
