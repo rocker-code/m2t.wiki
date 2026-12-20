@@ -1,6 +1,6 @@
 ## Recursos e medições
 
-Valores observados no repositório do Rancho (Magento 2.4.8-p4), numa máquina Linux com 4 núcleos
+Valores observados na aplicação de teste (Magento 2.4.8-p4), numa máquina Linux com 4 núcleos
 e 16 GB:
 
 | Item | Observado |
